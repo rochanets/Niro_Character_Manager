@@ -101,3 +101,10 @@ git. No computador, abra a pasta do repositório como cofre do Obsidian
   feito e o que ficou pendente, e commite junto.
 - Links entre notas em **markdown comum** (`[texto](arquivo.md)`), não `[[wikilink]]`,
   para funcionar no GitHub e no celular.
+
+## Regras genéricas (ECC)
+
+`.claude/rules/ecc/` traz regras genéricas de estilo, segurança e revisão. **Se
+conflitarem com este `CLAUDE.md`, vale este arquivo.** As que não se aplicam (agentes
+automáticos, fluxo de pesquisa, hooks) ficam em `.claude/ecc-referencia/`, fora do
+carregamento automático. Histórico: `docs/decisoes/0001-gestao-das-regras-ecc.md`.

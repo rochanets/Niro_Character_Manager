@@ -26,4 +26,6 @@ O que isso obriga a fazer (ou proíbe).
 
 ## Índice
 
-(vazio — adicione uma linha por decisão: `- [0001 — Título](0001-assunto.md)`)
+- [0001 — Gestão das regras genéricas (ECC)](0001-gestao-das-regras-ecc.md)
+
+(adicione uma linha por decisão nova)

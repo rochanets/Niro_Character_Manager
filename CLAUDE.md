@@ -84,3 +84,20 @@ barra até `status == 'done'`.
 - Todo campo escrito precisa ser **lido de volta e verificado**, com nova tentativa se
   não bateu.
 - Testar contra uma réplica local em HTML antes de me pedir para validar em produção.
+
+## Memória do projeto (vale no celular e no Obsidian)
+
+A fonte de verdade é **o que está no repositório**. Nota que existe só no Obsidian
+local não chega ao Claude do celular — por isso as notas moram em `docs/` e vão por
+git. No computador, abra a pasta do repositório como cofre do Obsidian
+(`docs/README.md` é a página inicial; a pasta `.obsidian/` não é versionada).
+
+- **Antes de mexer em algo grande**, leia `docs/README.md` e as decisões em
+  `docs/decisoes/`. Decisão fechada não se reabre sem me avisar.
+- **Tomou uma decisão que muda o rumo** (stack, regra de negócio, formato de dado)?
+  Crie `docs/decisoes/NNNN-assunto.md` (modelo em `docs/decisoes/README.md`) e
+  inclua no índice.
+- **Ao terminar um trabalho**, acrescente em `docs/sessoes/AAAA-MM-DD.md` o que foi
+  feito e o que ficou pendente, e commite junto.
+- Links entre notas em **markdown comum** (`[texto](arquivo.md)`), não `[[wikilink]]`,
+  para funcionar no GitHub e no celular.
